@@ -19,8 +19,9 @@ if (opcio == 3) {
 }
 if (opcio == 0) {
     console.log("Gracies per visitar NETLLEVANT!");
+    break;
 }
 if (opcio < 0 || opcio > 3) {
     console.log("Opcio no valida");
 }
-} while(opcio < 0 || opcio > 3);
+} while(opcio != 0 || opcio != 1 || opcio != 2 || opcio != 3);
