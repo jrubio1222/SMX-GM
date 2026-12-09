@@ -24,6 +24,7 @@ let pingmin = 0;
 let pingmax = 0;
 let sumapings = 0;
 let hastag = "";
+let pinghastag = 0;
 
 for (let mesuresfetes = 1; mesuresfetes <= mesures; mesuresfetes++) {
     while (true) {
@@ -46,11 +47,12 @@ for (let mesuresfetes = 1; mesuresfetes <= mesures; mesuresfetes++) {
                 paquetsrebuts++;
                 sumapings = sumapings + ping;
                 if (ping >= 10) {
-                    for (let ms = 0; ms < ping; ms = ms + 10) {
-                        hastag = String(hastag) + "#";
+                    pinghastag = ping / 10;
+                    for (let ms = 0; ms < Math.floor(pinghastag).toFixed(0); ms++) {
+                     hastag = String(hastag) + "#"
                     }
                 }
-                console.log(`Mesura 1:${hastag} ${ping} ms`);
+                console.log(`Mesura 1:${hastag} ${ping} ms`)
                 hastag = "";
                 break;
             }
